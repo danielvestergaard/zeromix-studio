@@ -1,0 +1,613 @@
+{
+  "brand": "ZEROMIX",
+  "tagline": "Håndlavede messingvaske & armaturer",
+  "plateWidth": 1344,
+  "plateHeight": 756,
+  "cropRect": {
+    "x": 0.13988095238095238,
+    "y": 0.07936507936507936,
+    "w": 0.8497023809523809,
+    "h": 0.8201058201058201,
+    "pixelWidth": 1142,
+    "pixelHeight": 620
+  },
+  "defaultStyle": "pietra",
+  "styles": [
+    {
+      "id": "pietra",
+      "label": "Pietra Grey",
+      "subtitle": "Belgisk kalksten · Røget eg",
+      "swatchStone": "#3c3b39",
+      "swatchWood": "#46362b",
+      "tone": "dark",
+      "bareDay": "assets/bare-day-pietra.webp",
+      "bareNight": "assets/bare-night-pietra.webp",
+      "itemOverrides": {}
+    }
+  ],
+  "plates": {
+    "day": "assets/bare-day-pietra.webp",
+    "night": "assets/bare-night-pietra.webp"
+  },
+  "maps": {
+    "normals": "assets/map-normals.png",
+    "depth": "assets/map-depth.png",
+    "materials": "assets/map-materials.png",
+    "instances": "assets/map-instances.png"
+  },
+  "mountings": [
+    {
+      "id": "underlimet",
+      "label": "Underlimet",
+      "shortDesc": "Underlimning · 22 mm 90° CNC-skåret stenkant"
+    },
+    {
+      "id": "planlimet",
+      "label": "Planlimet",
+      "shortDesc": "Planlimning · messingkant i plan med stenpladen"
+    },
+    {
+      "id": "nedfaeldet",
+      "label": "Nedfældet",
+      "shortDesc": "Nedfældning · 2 mm messingkant hviler ovenpå stenpladen"
+    }
+  ],
+  "zones": [
+    {
+      "id": "vask",
+      "label": "VASK",
+      "required": false
+    },
+    {
+      "id": "vandhane",
+      "label": "VANDHANE",
+      "required": false
+    }
+  ],
+  "items": [
+    {
+      "id": "rektangulaer-underlimet",
+      "modelId": "rektangulaer",
+      "mountingId": "underlimet",
+      "zone": "vask",
+      "zoneLabel": "VASK",
+      "zIndex": 10,
+      "title": "Rektangulær vask til underlimning",
+      "shortName": "Rektangulær 540",
+      "subtitle": "MASSIV MESSING · 540 × 440 MM · UNDERLIMET",
+      "priceDkk": 7995,
+      "priceFormatted": "7.995 kr",
+      "material": "Massiv messing (70 % kobber), blankpoleret",
+      "dimensions": "Ydermål B 540 × D 440 mm · Kumme 500 × 400 × 180 mm",
+      "mounting": "Underlimning · 22 mm 90° CNC-skåret stenkant · inkl. messingventil & rist",
+      "url": "https://zeromix.dk/products/rektangulaer-messing-vask-til-underlimning",
+      "defaultActive": false,
+      "zoomFocus": [
+        0.54,
+        0.62
+      ],
+      "zoomScale": 2.05,
+      "cardSide": "left",
+      "bboxNorm": [
+        0.33482142857142855,
+        0.5079365079365079,
+        0.7172619047619048,
+        0.7354497354497355
+      ],
+      "assets": {
+        "day": "assets/item-day-rektangulaer-underlimet.png",
+        "night": "assets/item-night-rektangulaer-underlimet.png",
+        "shadowDay": "assets/shadow-day-rektangulaer-underlimet.png",
+        "shadowNight": "assets/shadow-night-rektangulaer-underlimet.png",
+        "thumb": "assets/thumb-rektangulaer-underlimet.png",
+        "closeupDay": "assets/closeup-day-rektangulaer-underlimet.webp",
+        "closeupNight": "assets/closeup-night-rektangulaer-underlimet.webp"
+      }
+    },
+    {
+      "id": "stor-rektangulaer-underlimet",
+      "modelId": "stor-rektangulaer",
+      "mountingId": "underlimet",
+      "zone": "vask",
+      "zoneLabel": "VASK",
+      "zIndex": 10,
+      "title": "Stor rektangulær vask til underlimning",
+      "shortName": "Stor rektangulær 740",
+      "subtitle": "MASSIV MESSING · 740 × 440 MM · UNDERLIMET",
+      "priceDkk": 10995,
+      "priceFormatted": "10.995 kr",
+      "material": "Massiv messing (70 % kobber), blankpoleret",
+      "dimensions": "Ydermål B 740 × D 440 mm · Kumme 700 × 400 × 180 mm",
+      "mounting": "Underlimning · 22 mm 90° CNC-skåret stenkant · inkl. messingventil & rist",
+      "url": "https://zeromix.dk/products/stor-rektangulaer-vask-til-underlimning",
+      "defaultActive": false,
+      "zoomFocus": [
+        0.54,
+        0.62
+      ],
+      "zoomScale": 1.9,
+      "cardSide": "left",
+      "bboxNorm": [
+        0.28720238095238093,
+        0.4947089947089947,
+        0.7723214285714286,
+        0.7592592592592593
+      ],
+      "assets": {
+        "day": "assets/item-day-stor-rektangulaer-underlimet.png",
+        "night": "assets/item-night-stor-rektangulaer-underlimet.png",
+        "shadowDay": "assets/shadow-day-stor-rektangulaer-underlimet.png",
+        "shadowNight": "assets/shadow-night-stor-rektangulaer-underlimet.png",
+        "thumb": "assets/thumb-stor-rektangulaer-underlimet.png",
+        "closeupDay": "assets/closeup-day-stor-rektangulaer-underlimet.webp",
+        "closeupNight": "assets/closeup-night-stor-rektangulaer-underlimet.webp"
+      }
+    },
+    {
+      "id": "kvadratisk-underlimet",
+      "modelId": "kvadratisk",
+      "mountingId": "underlimet",
+      "zone": "vask",
+      "zoneLabel": "VASK",
+      "zIndex": 10,
+      "title": "Kvadratisk vask til underlimning",
+      "shortName": "Kvadratisk 445",
+      "subtitle": "MASSIV MESSING · 445 × 445 MM · UNDERLIMET",
+      "priceDkk": 6995,
+      "priceFormatted": "6.995 kr",
+      "material": "Massiv messing (70 % kobber), blankpoleret",
+      "dimensions": "Ydermål B 445 × D 445 mm · Kumme 405 × 405 × 200 mm",
+      "mounting": "Underlimning · 22 mm 90° CNC-skåret stenkant · inkl. messingventil & rist",
+      "url": "https://zeromix.dk/products/kvadratisk-messing-vask-til-underlimning",
+      "defaultActive": false,
+      "zoomFocus": [
+        0.54,
+        0.62
+      ],
+      "zoomScale": 2.15,
+      "cardSide": "left",
+      "bboxNorm": [
+        0.35788690476190477,
+        0.5132275132275133,
+        0.6912202380952381,
+        0.7261904761904762
+      ],
+      "assets": {
+        "day": "assets/item-day-kvadratisk-underlimet.png",
+        "night": "assets/item-night-kvadratisk-underlimet.png",
+        "shadowDay": "assets/shadow-day-kvadratisk-underlimet.png",
+        "shadowNight": "assets/shadow-night-kvadratisk-underlimet.png",
+        "thumb": "assets/thumb-kvadratisk-underlimet.png",
+        "closeupDay": "assets/closeup-day-kvadratisk-underlimet.webp",
+        "closeupNight": "assets/closeup-night-kvadratisk-underlimet.webp"
+      }
+    },
+    {
+      "id": "rund-underlimet",
+      "modelId": "rund",
+      "mountingId": "underlimet",
+      "zone": "vask",
+      "zoneLabel": "VASK",
+      "zIndex": 10,
+      "title": "Rund køkkenvask (underlimet)",
+      "shortName": "Rund Ø460",
+      "subtitle": "MASSIV MESSING · Ø460 MM · UNDERLIMET",
+      "priceDkk": 8995,
+      "priceFormatted": "8.995 kr",
+      "material": "Massiv messing (70 % kobber), blankpoleret",
+      "dimensions": "Ydermål Ø460 mm · Kumme Ø400 × H 162 mm",
+      "mounting": "Underlimning · 22 mm 90° CNC-skåret stenkant · inkl. messingventil",
+      "url": "https://zeromix.dk/products/rund-koekkenvask-i-messing",
+      "defaultActive": false,
+      "zoomFocus": [
+        0.54,
+        0.62
+      ],
+      "zoomScale": 2.15,
+      "cardSide": "left",
+      "bboxNorm": [
+        0.40625,
+        0.5396825396825397,
+        0.6517857142857143,
+        0.6944444444444444
+      ],
+      "assets": {
+        "day": "assets/item-day-rund-underlimet.png",
+        "night": "assets/item-night-rund-underlimet.png",
+        "shadowDay": "assets/shadow-day-rund-underlimet.png",
+        "shadowNight": "assets/shadow-night-rund-underlimet.png",
+        "thumb": "assets/thumb-rund-underlimet.png",
+        "closeupDay": "assets/closeup-day-rund-underlimet.webp",
+        "closeupNight": "assets/closeup-night-rund-underlimet.webp"
+      }
+    },
+    {
+      "id": "rektangulaer-planlimet",
+      "modelId": "rektangulaer",
+      "mountingId": "planlimet",
+      "zone": "vask",
+      "zoneLabel": "VASK",
+      "zIndex": 10,
+      "title": "Rektangulær vask til planlimning",
+      "shortName": "Rektangulær 580",
+      "subtitle": "MASSIV MESSING · 580 × 565 MM · HANEHUL · PLANLIMET",
+      "priceDkk": 8995,
+      "priceFormatted": "8.995 kr",
+      "material": "Massiv messing (70 % kobber), blankpoleret",
+      "dimensions": "Ydermål B 580 × D 565 mm · 125 mm bagkant m. Ø35 hanehul · Kumme 500 × 400 × 200 mm",
+      "mounting": "Planlimning · messingkant i plan med stenpladen · inkl. messingventil & rist",
+      "url": "https://zeromix.dk/products/rektangulaer-vask-til-planlimning-nedfaeldning",
+      "defaultActive": true,
+      "zoomFocus": [
+        0.54,
+        0.62
+      ],
+      "zoomScale": 2.05,
+      "cardSide": "left",
+      "bboxNorm": [
+        0.30431547619047616,
+        0.47619047619047616,
+        0.7559523809523809,
+        0.7592592592592593
+      ],
+      "assets": {
+        "day": "assets/item-day-rektangulaer-planlimet.png",
+        "night": "assets/item-night-rektangulaer-planlimet.png",
+        "shadowDay": "assets/shadow-day-rektangulaer-planlimet.png",
+        "shadowNight": "assets/shadow-night-rektangulaer-planlimet.png",
+        "thumb": "assets/thumb-rektangulaer-planlimet.png",
+        "closeupDay": "assets/closeup-day-rektangulaer-planlimet.webp",
+        "closeupNight": "assets/closeup-night-rektangulaer-planlimet.webp"
+      }
+    },
+    {
+      "id": "rund-planlimet",
+      "modelId": "rund",
+      "mountingId": "planlimet",
+      "zone": "vask",
+      "zoneLabel": "VASK",
+      "zIndex": 10,
+      "title": "Rund køkkenvask (planlimet)",
+      "shortName": "Rund Ø460",
+      "subtitle": "MASSIV MESSING · Ø460 MM · PLANLIMET",
+      "priceDkk": 8995,
+      "priceFormatted": "8.995 kr",
+      "material": "Massiv messing (70 % kobber), blankpoleret",
+      "dimensions": "Ydermål Ø460 mm · 30 mm kant · Kumme Ø400 × H 162 mm",
+      "mounting": "Planlimning · messingkant i plan med stenpladen · inkl. messingventil",
+      "url": "https://zeromix.dk/products/rund-koekkenvask-i-messing",
+      "defaultActive": false,
+      "zoomFocus": [
+        0.54,
+        0.62
+      ],
+      "zoomScale": 2.15,
+      "cardSide": "left",
+      "bboxNorm": [
+        0.390625,
+        0.5317460317460317,
+        0.6674107142857143,
+        0.7063492063492064
+      ],
+      "assets": {
+        "day": "assets/item-day-rund-planlimet.png",
+        "night": "assets/item-night-rund-planlimet.png",
+        "shadowDay": "assets/shadow-day-rund-planlimet.png",
+        "shadowNight": "assets/shadow-night-rund-planlimet.png",
+        "thumb": "assets/thumb-rund-planlimet.png",
+        "closeupDay": "assets/closeup-day-rund-planlimet.webp",
+        "closeupNight": "assets/closeup-night-rund-planlimet.webp"
+      }
+    },
+    {
+      "id": "rektangulaer-nedfaeldet",
+      "modelId": "rektangulaer",
+      "mountingId": "nedfaeldet",
+      "zone": "vask",
+      "zoneLabel": "VASK",
+      "zIndex": 10,
+      "title": "Rektangulær vask til nedfældning",
+      "shortName": "Rektangulær 580",
+      "subtitle": "MASSIV MESSING · 580 × 565 MM · HANEHUL · NEDFÆLDET",
+      "priceDkk": 8995,
+      "priceFormatted": "8.995 kr",
+      "material": "Massiv messing (70 % kobber), blankpoleret",
+      "dimensions": "Ydermål B 580 × D 565 mm · 125 mm bagkant m. Ø35 hanehul · Kumme 500 × 400 × 200 mm",
+      "mounting": "Nedfældning · 2 mm messingkant hviler ovenpå stenpladen · inkl. messingventil & rist",
+      "url": "https://zeromix.dk/products/rektangulaer-vask-til-planlimning-nedfaeldning",
+      "defaultActive": false,
+      "zoomFocus": [
+        0.54,
+        0.62
+      ],
+      "zoomScale": 2.05,
+      "cardSide": "left",
+      "bboxNorm": [
+        0.30282738095238093,
+        0.47619047619047616,
+        0.7566964285714286,
+        0.7605820105820106
+      ],
+      "assets": {
+        "day": "assets/item-day-rektangulaer-nedfaeldet.png",
+        "night": "assets/item-night-rektangulaer-nedfaeldet.png",
+        "shadowDay": "assets/shadow-day-rektangulaer-nedfaeldet.png",
+        "shadowNight": "assets/shadow-night-rektangulaer-nedfaeldet.png",
+        "thumb": "assets/thumb-rektangulaer-nedfaeldet.png",
+        "closeupDay": "assets/closeup-day-rektangulaer-nedfaeldet.webp",
+        "closeupNight": "assets/closeup-night-rektangulaer-nedfaeldet.webp"
+      }
+    },
+    {
+      "id": "rund-nedfaeldet",
+      "modelId": "rund",
+      "mountingId": "nedfaeldet",
+      "zone": "vask",
+      "zoneLabel": "VASK",
+      "zIndex": 10,
+      "title": "Rund køkkenvask (nedfældet)",
+      "shortName": "Rund Ø460",
+      "subtitle": "MASSIV MESSING · Ø460 MM · NEDFÆLDET",
+      "priceDkk": 8995,
+      "priceFormatted": "8.995 kr",
+      "material": "Massiv messing (70 % kobber), blankpoleret",
+      "dimensions": "Ydermål Ø460 mm · 30 mm kant · Kumme Ø400 × H 162 mm",
+      "mounting": "Nedfældning · 2 mm messingkant hviler ovenpå stenpladen · inkl. messingventil",
+      "url": "https://zeromix.dk/products/rund-koekkenvask-i-messing",
+      "defaultActive": false,
+      "zoomFocus": [
+        0.54,
+        0.62
+      ],
+      "zoomScale": 2.15,
+      "cardSide": "left",
+      "bboxNorm": [
+        0.3898809523809524,
+        0.5317460317460317,
+        0.6681547619047619,
+        0.7063492063492064
+      ],
+      "assets": {
+        "day": "assets/item-day-rund-nedfaeldet.png",
+        "night": "assets/item-night-rund-nedfaeldet.png",
+        "shadowDay": "assets/shadow-day-rund-nedfaeldet.png",
+        "shadowNight": "assets/shadow-night-rund-nedfaeldet.png",
+        "thumb": "assets/thumb-rund-nedfaeldet.png",
+        "closeupDay": "assets/closeup-day-rund-nedfaeldet.webp",
+        "closeupNight": "assets/closeup-night-rund-nedfaeldet.webp"
+      }
+    },
+    {
+      "id": "afsaetning-hojre-planlimet",
+      "modelId": "afsaetning-hojre",
+      "mountingId": "planlimet",
+      "zone": "vask",
+      "zoneLabel": "VASK",
+      "zIndex": 10,
+      "title": "Rektangulær vask med afsætning til højre",
+      "shortName": "Afsætning højre",
+      "subtitle": "MASSIV MESSING · 925 × 520 MM · HANEHUL · PLANLIMET",
+      "priceDkk": 13995,
+      "priceFormatted": "13.995 kr",
+      "material": "Massiv messing (70 % kobber), blankpoleret · 1,2 mm / 2,0 mm",
+      "dimensions": "Ydermål B 925 × D 520 mm · Kumme 504 × 400 × 200 mm · Afsætning 361 × 400 mm",
+      "mounting": "Planlimning · messingkant i plan med stenpladen · inkl. messingventil & rist",
+      "url": "https://zeromix.dk/products/rektangulaer-vask-med-afsaetning-til-hojre-side",
+      "defaultActive": false,
+      "zoomFocus": [
+        0.64,
+        0.64
+      ],
+      "zoomScale": 1.75,
+      "cardSide": "left",
+      "bboxNorm": [
+        0.32068452380952384,
+        0.47883597883597884,
+        0.9561011904761905,
+        0.8373015873015873
+      ],
+      "assets": {
+        "day": "assets/item-day-afsaetning-hojre-planlimet.png",
+        "night": "assets/item-night-afsaetning-hojre-planlimet.png",
+        "shadowDay": "assets/shadow-day-afsaetning-hojre-planlimet.png",
+        "shadowNight": "assets/shadow-night-afsaetning-hojre-planlimet.png",
+        "thumb": "assets/thumb-afsaetning-hojre-planlimet.png",
+        "closeupDay": "assets/closeup-day-afsaetning-hojre-planlimet.webp",
+        "closeupNight": "assets/closeup-night-afsaetning-hojre-planlimet.webp"
+      }
+    },
+    {
+      "id": "afsaetning-hojre-nedfaeldet",
+      "modelId": "afsaetning-hojre",
+      "mountingId": "nedfaeldet",
+      "zone": "vask",
+      "zoneLabel": "VASK",
+      "zIndex": 10,
+      "title": "Rektangulær vask med afsætning til højre",
+      "shortName": "Afsætning højre",
+      "subtitle": "MASSIV MESSING · 925 × 520 MM · HANEHUL · NEDFÆLDET",
+      "priceDkk": 13995,
+      "priceFormatted": "13.995 kr",
+      "material": "Massiv messing (70 % kobber), blankpoleret · 1,2 mm / 2,0 mm",
+      "dimensions": "Ydermål B 925 × D 520 mm · Kumme 504 × 400 × 200 mm · Afsætning 361 × 400 mm",
+      "mounting": "Nedfældning · 2 mm messingkant hviler ovenpå stenpladen · inkl. messingventil & rist",
+      "url": "https://zeromix.dk/products/rektangulaer-vask-med-afsaetning-til-hojre-side",
+      "defaultActive": false,
+      "zoomFocus": [
+        0.64,
+        0.64
+      ],
+      "zoomScale": 1.75,
+      "cardSide": "left",
+      "bboxNorm": [
+        0.31919642857142855,
+        0.47883597883597884,
+        0.9575892857142857,
+        0.83994708994709
+      ],
+      "assets": {
+        "day": "assets/item-day-afsaetning-hojre-nedfaeldet.png",
+        "night": "assets/item-night-afsaetning-hojre-nedfaeldet.png",
+        "shadowDay": "assets/shadow-day-afsaetning-hojre-nedfaeldet.png",
+        "shadowNight": "assets/shadow-night-afsaetning-hojre-nedfaeldet.png",
+        "thumb": "assets/thumb-afsaetning-hojre-nedfaeldet.png",
+        "closeupDay": "assets/closeup-day-afsaetning-hojre-nedfaeldet.webp",
+        "closeupNight": "assets/closeup-night-afsaetning-hojre-nedfaeldet.webp"
+      }
+    },
+    {
+      "id": "afsaetning-venstre-planlimet",
+      "modelId": "afsaetning-venstre",
+      "mountingId": "planlimet",
+      "zone": "vask",
+      "zoneLabel": "VASK",
+      "zIndex": 10,
+      "title": "Rektangulær vask med afsætning til venstre",
+      "shortName": "Afsætning venstre",
+      "subtitle": "MASSIV MESSING · 925 × 520 MM · HANEHUL · PLANLIMET",
+      "priceDkk": 13995,
+      "priceFormatted": "13.995 kr",
+      "material": "Massiv messing (70 % kobber), blankpoleret · 1,2 mm / 2,0 mm",
+      "dimensions": "Ydermål B 925 × D 520 mm · Kumme 504 × 400 × 200 mm · Afsætning 361 × 400 mm",
+      "mounting": "Planlimning · messingkant i plan med stenpladen · inkl. messingventil & rist",
+      "url": "https://zeromix.dk/products/rektangulaer-vask-med-afsaetning-til-venstre-side",
+      "defaultActive": false,
+      "zoomFocus": [
+        0.46,
+        0.61
+      ],
+      "zoomScale": 1.75,
+      "cardSide": "right",
+      "bboxNorm": [
+        0.15773809523809523,
+        0.44047619047619047,
+        0.75,
+        0.7433862433862434
+      ],
+      "assets": {
+        "day": "assets/item-day-afsaetning-venstre-planlimet.png",
+        "night": "assets/item-night-afsaetning-venstre-planlimet.png",
+        "shadowDay": "assets/shadow-day-afsaetning-venstre-planlimet.png",
+        "shadowNight": "assets/shadow-night-afsaetning-venstre-planlimet.png",
+        "thumb": "assets/thumb-afsaetning-venstre-planlimet.png",
+        "closeupDay": "assets/closeup-day-afsaetning-venstre-planlimet.webp",
+        "closeupNight": "assets/closeup-night-afsaetning-venstre-planlimet.webp"
+      }
+    },
+    {
+      "id": "afsaetning-venstre-nedfaeldet",
+      "modelId": "afsaetning-venstre",
+      "mountingId": "nedfaeldet",
+      "zone": "vask",
+      "zoneLabel": "VASK",
+      "zIndex": 10,
+      "title": "Rektangulær vask med afsætning til venstre",
+      "shortName": "Afsætning venstre",
+      "subtitle": "MASSIV MESSING · 925 × 520 MM · HANEHUL · NEDFÆLDET",
+      "priceDkk": 13995,
+      "priceFormatted": "13.995 kr",
+      "material": "Massiv messing (70 % kobber), blankpoleret · 1,2 mm / 2,0 mm",
+      "dimensions": "Ydermål B 925 × D 520 mm · Kumme 504 × 400 × 200 mm · Afsætning 361 × 400 mm",
+      "mounting": "Nedfældning · 2 mm messingkant hviler ovenpå stenpladen · inkl. messingventil & rist",
+      "url": "https://zeromix.dk/products/rektangulaer-vask-med-afsaetning-til-venstre-side",
+      "defaultActive": false,
+      "zoomFocus": [
+        0.46,
+        0.61
+      ],
+      "zoomScale": 1.75,
+      "cardSide": "right",
+      "bboxNorm": [
+        0.15625,
+        0.43915343915343913,
+        0.7514880952380952,
+        0.7447089947089947
+      ],
+      "assets": {
+        "day": "assets/item-day-afsaetning-venstre-nedfaeldet.png",
+        "night": "assets/item-night-afsaetning-venstre-nedfaeldet.png",
+        "shadowDay": "assets/shadow-day-afsaetning-venstre-nedfaeldet.png",
+        "shadowNight": "assets/shadow-night-afsaetning-venstre-nedfaeldet.png",
+        "thumb": "assets/thumb-afsaetning-venstre-nedfaeldet.png",
+        "closeupDay": "assets/closeup-day-afsaetning-venstre-nedfaeldet.webp",
+        "closeupNight": "assets/closeup-night-afsaetning-venstre-nedfaeldet.webp"
+      }
+    },
+    {
+      "id": "u-tud",
+      "modelId": "u-tud",
+      "zone": "vandhane",
+      "zoneLabel": "VANDHANE",
+      "zIndex": 20,
+      "title": "Vandhane med U-tud",
+      "shortName": "U-tud",
+      "subtitle": "MAT SORT STÅL & MESSING · H 325 MM",
+      "priceDkk": 2495,
+      "priceFormatted": "2.495 kr",
+      "material": "SUS 304 mat sort + massiv poleret messing MS70",
+      "dimensions": "Højde 325 mm · Udløbshøjde 241 mm · Fremspring 233 mm",
+      "mounting": "360° svingtud · Ø35 mm hanehul · inkl. messinggreb",
+      "url": "https://zeromix.dk/products/vandhane-med-u-tud",
+      "defaultActive": true,
+      "zoomFocus": [
+        0.58,
+        0.38
+      ],
+      "zoomScale": 2.15,
+      "cardSide": "right",
+      "bboxNorm": [
+        0.5275297619047619,
+        0.23809523809523808,
+        0.6361607142857143,
+        0.5370370370370371
+      ],
+      "assets": {
+        "day": "assets/item-day-u-tud.png",
+        "night": "assets/item-night-u-tud.png",
+        "shadowDay": "assets/shadow-day-u-tud.png",
+        "shadowNight": "assets/shadow-night-u-tud.png",
+        "thumb": "assets/thumb-u-tud.png",
+        "closeupDay": "assets/closeup-day-u-tud.webp",
+        "closeupNight": "assets/closeup-night-u-tud.webp"
+      }
+    },
+    {
+      "id": "c-tud",
+      "modelId": "c-tud",
+      "zone": "vandhane",
+      "zoneLabel": "VANDHANE",
+      "zIndex": 20,
+      "title": "Vandhane med C-tud",
+      "shortName": "C-tud",
+      "subtitle": "MAT SORT STÅL & MESSING · H 342 MM",
+      "priceDkk": 2295,
+      "priceFormatted": "2.295 kr",
+      "material": "SUS 304 mat sort + massiv poleret messing MS70",
+      "dimensions": "Højde 342 mm · Udløbshøjde 240 mm · Fremspring 196 mm",
+      "mounting": "360° svingtud · Ø35 mm hanehul · inkl. messinggreb",
+      "url": "https://zeromix.dk/products/vandhane-med-c-tud",
+      "defaultActive": false,
+      "zoomFocus": [
+        0.58,
+        0.38
+      ],
+      "zoomScale": 2.15,
+      "cardSide": "right",
+      "bboxNorm": [
+        0.5275297619047619,
+        0.2222222222222222,
+        0.6361607142857143,
+        0.5370370370370371
+      ],
+      "assets": {
+        "day": "assets/item-day-c-tud.png",
+        "night": "assets/item-night-c-tud.png",
+        "shadowDay": "assets/shadow-day-c-tud.png",
+        "shadowNight": "assets/shadow-night-c-tud.png",
+        "thumb": "assets/thumb-c-tud.png",
+        "closeupDay": "assets/closeup-day-c-tud.webp",
+        "closeupNight": "assets/closeup-night-c-tud.webp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZEROMIX — Messingvaske &amp; Armaturer · Interaktivt Studie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Space+Grotesk:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-BuRN1dQI.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C8LkIo8I.css">
+  </head>
+  <body data-mood="day">
+    <div id="loading-veil" class="loading-veil" aria-live="polite">
+      <div class="loading-veil__inner">
+        <img class="loading-veil__logo" src="assets/zeromix-logo-white.png" alt="zeromix" />
+        <span class="loading-veil__sub">Massiv messing</span>
+        <div class="loading-veil__bar"><div id="loading-progress" class="loading-veil__fill"></div></div>
+      </div>
+    </div>
+
+    <main id="stage-root" class="stage-root">
+      <canvas id="gl-canvas" class="gl-canvas"></canvas>
+      <canvas id="cad-canvas" class="cad-canvas" hidden></canvas>
+      <div class="stage-scrim stage-scrim--top" aria-hidden="true"></div>
+      <div id="left-scrim" class="stage-scrim stage-scrim--left" aria-hidden="true"></div>
+
+      <!-- Top Header Chrome -->
+      <header class="top-bar">
+        <button id="wordmark-btn" class="wordmark" type="button" title="Tilbage til oversigt" aria-label="Zeromix">
+          <img class="wordmark__logo" src="assets/zeromix-logo-white.png" alt="zeromix" />
+        </button>
+
+        <div id="hover-readout" class="hover-readout" aria-live="polite">
+          <div id="hover-title" class="hover-readout__title"></div>
+          <div id="hover-meta" class="hover-readout__meta"></div>
+        </div>
+
+        <nav class="top-actions" aria-label="Visningskontroller">
+          <button id="btn-mood-toggle" class="icon-btn icon-btn--mood" type="button" title="Skift til aftenstemning (N)" aria-label="Skift mellem dagslys og aftenstemning" aria-pressed="false">
+            <svg class="mood-icon mood-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
+              <path d="M20.2 14.8A8.2 8.2 0 0 1 9.2 3.8a8.4 8.4 0 1 0 11 11Z" stroke-linejoin="round" />
+            </svg>
+            <svg class="mood-icon mood-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" />
+              <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" stroke-linecap="round" />
+            </svg>
+          </button>
+          <button id="btn-randomize" class="icon-btn" type="button" title="Skift kombination (R)" aria-label="Tilfældig kombination">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65">
+              <rect x="3.5" y="3.5" width="17" height="17" rx="2.5" />
+              <circle cx="8.5" cy="8.5" r="1.2" fill="currentColor" stroke="none" />
+              <circle cx="15.5" cy="8.5" r="1.2" fill="currentColor" stroke="none" />
+              <circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none" />
+              <circle cx="8.5" cy="15.5" r="1.2" fill="currentColor" stroke="none" />
+              <circle cx="15.5" cy="15.5" r="1.2" fill="currentColor" stroke="none" />
+            </svg>
+          </button>
+        </nav>
+      </header>
+
+      <!-- Left Negative-Space Zone Selector -->
+      <aside id="zone-rail" class="zone-rail" aria-label="Vælg produkter"></aside>
+
+      <!-- Bottom-Right Utility Controls (hidden for clean presentation; keyboard shortcuts W / Space / G remain active) -->
+      <div id="bottom-controls" class="bottom-controls" hidden>
+        <button id="btn-cad" class="text-btn" type="button" title="Skift 3D CAD wireframe / 3D model (W)">
+          3D CAD <span class="kbd">W</span>
+        </button>
+        <button id="btn-optics" class="text-btn" type="button" title="Hold Space for overfladekort">
+          KORT <span class="kbd">SPACE</span>
+        </button>
+        <button id="btn-clear" class="text-btn" type="button" title="Vis ren stenbordplade">
+          RYD ALLE
+        </button>
+      </div>
+
+      <!-- 5-Band Optics Map Legend (visible when Space is held or optics active) -->
+      <div id="optics-labels" class="optics-labels" hidden>
+        <span>PHOTOGRAPH</span>
+        <span>NORMALS</span>
+        <span>DEPTH</span>
+        <span>MATERIALS</span>
+        <span>INSTANCES</span>
+      </div>
+
+      <!-- Feathered 4K Macro Detail Panel -->
+      <section id="detail-panel" class="detail-panel" hidden aria-label="Produktdetaljer">
+        <div class="detail-panel__backdrop"></div>
+        <div class="detail-panel__content">
+          <div class="detail-panel__eyebrow" id="detail-eyebrow"></div>
+          <h1 class="detail-panel__title" id="detail-title"></h1>
+          <div class="detail-panel__price" id="detail-price"></div>
+          <p class="detail-panel__specs" id="detail-material"></p>
+          <p class="detail-panel__specs" id="detail-dimensions"></p>
+          <p class="detail-panel__specs" id="detail-mounting"></p>
+
+          <div class="detail-panel__thumb-row">
+            <img id="detail-alt-thumb" class="detail-panel__thumb" alt="" />
+            <div class="detail-panel__badge">4K MACRO · DYNAMISK MESSINGLYS</div>
+          </div>
+
+          <div class="detail-panel__actions">
+            <a id="detail-shop-link" class="cta-primary" target="_blank" rel="noopener noreferrer">
+              SE PÅ ZEROMIX.DK ↗
+            </a>
+          </div>
+
+          <div class="detail-panel__nav">
+            <button id="detail-toggle-stack" class="text-btn" type="button">VIS I OPSTILLING</button>
+            <button id="detail-return" class="text-btn" type="button">TILBAGE TIL KØKKEN</button>
+            <div class="detail-panel__arrows">
+              <button id="detail-prev" class="icon-btn icon-btn--sm" type="button" aria-label="Forrige">←</button>
+              <button id="detail-next" class="icon-btn icon-btn--sm" type="button" aria-label="Næste">→</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Collapsible G-key Studio Tuning Panel -->
+      <aside id="studio-panel" class="studio-panel" hidden aria-label="Studio Tuning">
+        <div class="studio-panel__header">
+          <div>
+            <span class="studio-panel__title">STUDIO</span>
+            <span id="studio-mood-tag" class="studio-panel__tag">DAY</span>
+          </div>
+          <button id="studio-close" class="icon-btn icon-btn--sm" type="button" aria-label="Luk Studio">✕</button>
+        </div>
+        <div id="studio-controls" class="studio-panel__body"></div>
+        <div class="studio-panel__footer">
+          <button id="studio-shine" class="text-btn" type="button">GLINT PREVIEW</button>
+          <button id="studio-copy" class="text-btn" type="button">COPY JSON</button>
+          <button id="studio-reset" class="text-btn" type="button">RESET</button>
+        </div>
+      </aside>
+    </main>
+
+  </body>
+</html>
