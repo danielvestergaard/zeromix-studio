@@ -812,6 +812,41 @@ async function main() {
       ({ bboxNorm } = await buildTightThumb(thumbRgba, CROP_PX.width, CROP_PX.height, path.join(OUT_DIR, thumbFile)));
     }
 
+    // Build dedicated per-SKU Day & 2700K Night macro closeups from raw/closeups-v8/<id>.jpg
+    const closeupSrc = path.join(RAW_DIR, 'closeups-v8', `${item.id}.jpg`);
+    const closeupDayFile = `closeup-day-${item.id}.webp`;
+    const closeupNightFile = `closeup-night-${item.id}.webp`;
+    try {
+      await fs.access(closeupSrc);
+      await sharp(closeupSrc)
+        .resize(1920, 1080, { fit: 'cover', position: 'centre', kernel: 'lanczos3' })
+        .webp({ quality: 90, effort: 5 })
+        .toFile(path.join(OUT_DIR, closeupDayFile));
+      // Warm 2700K evening architectural grade matching bare-night-pietra.webp
+      const { data: cDay, info: cInfo } = await sharp(closeupSrc)
+        .resize(1920, 1080, { fit: 'cover', position: 'centre', kernel: 'lanczos3' })
+        .removeAlpha()
+        .raw()
+        .toBuffer({ resolveWithObject: true });
+      const cNight = new Uint8Array(cDay.length);
+      for (let i = 0; i < cInfo.width * cInfo.height; i++) {
+        const p = i * 3;
+        const r = srgbToLinear(cDay[p]);
+        const g = srgbToLinear(cDay[p + 1]);
+        const b = srgbToLinear(cDay[p + 2]);
+        // Warm 2700K dimmed evening curve: preserve glowing brass highlights while deepening ambient stone shadows
+        const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+        const brassBoost = Math.max(0, Math.min(1, ((cDay[p] - cDay[p + 2]) - 18) / 55));
+        const exp = (0.34 + 0.26 * Math.min(1, lum * 2.2)) * (1 + brassBoost * 0.22);
+        cNight[p] = linearToSrgbU8(r * exp * 1.18);
+        cNight[p + 1] = linearToSrgbU8(g * exp * 0.93);
+        cNight[p + 2] = linearToSrgbU8(b * exp * 0.64);
+      }
+      await sharp(cNight, { raw: { width: cInfo.width, height: cInfo.height, channels: 3 } })
+        .webp({ quality: 88, effort: 5 })
+        .toFile(path.join(OUT_DIR, closeupNightFile));
+    } catch {}
+
     const { _file, _maskFile, _featheredSvg, _thumbSvg, _shadowBox, _cadTransform, closeupKey, ...cleanItem } = item;
     manifestItems.push({
       ...cleanItem,
@@ -822,8 +857,8 @@ async function main() {
         shadowDay: `assets/${shadowDayFile}`,
         shadowNight: `assets/${shadowNightFile}`,
         thumb: `assets/${thumbFile}`,
-        closeupDay: `assets/closeup-day-${closeupKey}.webp`,
-        closeupNight: `assets/closeup-night-${closeupKey}.webp`,
+        closeupDay: `assets/${closeupDayFile}`,
+        closeupNight: `assets/${closeupNightFile}`,
       },
     });
     console.log(`Processed v5 ${item.id} (bbox: ${bboxNorm.map((n) => n.toFixed(3)).join(', ')})`);

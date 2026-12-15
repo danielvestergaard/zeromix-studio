@@ -100,8 +100,8 @@
         "shadowDay": "assets/shadow-day-rektangulaer-underlimet.png",
         "shadowNight": "assets/shadow-night-rektangulaer-underlimet.png",
         "thumb": "assets/thumb-rektangulaer-underlimet.png",
-        "closeupDay": "assets/closeup-day-rektangulaer.webp",
-        "closeupNight": "assets/closeup-night-rektangulaer.webp"
+        "closeupDay": "assets/closeup-day-rektangulaer-underlimet.webp",
+        "closeupNight": "assets/closeup-night-rektangulaer-underlimet.webp"
       }
     },
     {
@@ -139,8 +139,8 @@
         "shadowDay": "assets/shadow-day-stor-rektangulaer-underlimet.png",
         "shadowNight": "assets/shadow-night-stor-rektangulaer-underlimet.png",
         "thumb": "assets/thumb-stor-rektangulaer-underlimet.png",
-        "closeupDay": "assets/closeup-day-stor-rektangulaer.webp",
-        "closeupNight": "assets/closeup-night-stor-rektangulaer.webp"
+        "closeupDay": "assets/closeup-day-stor-rektangulaer-underlimet.webp",
+        "closeupNight": "assets/closeup-night-stor-rektangulaer-underlimet.webp"
       }
     },
     {
@@ -178,8 +178,8 @@
         "shadowDay": "assets/shadow-day-kvadratisk-underlimet.png",
         "shadowNight": "assets/shadow-night-kvadratisk-underlimet.png",
         "thumb": "assets/thumb-kvadratisk-underlimet.png",
-        "closeupDay": "assets/closeup-day-kvadratisk.webp",
-        "closeupNight": "assets/closeup-night-kvadratisk.webp"
+        "closeupDay": "assets/closeup-day-kvadratisk-underlimet.webp",
+        "closeupNight": "assets/closeup-night-kvadratisk-underlimet.webp"
       }
     },
     {
@@ -217,8 +217,8 @@
         "shadowDay": "assets/shadow-day-rund-underlimet.png",
         "shadowNight": "assets/shadow-night-rund-underlimet.png",
         "thumb": "assets/thumb-rund-underlimet.png",
-        "closeupDay": "assets/closeup-day-rund.webp",
-        "closeupNight": "assets/closeup-night-rund.webp"
+        "closeupDay": "assets/closeup-day-rund-underlimet.webp",
+        "closeupNight": "assets/closeup-night-rund-underlimet.webp"
       }
     },
     {
@@ -256,8 +256,8 @@
         "shadowDay": "assets/shadow-day-rektangulaer-planlimet.png",
         "shadowNight": "assets/shadow-night-rektangulaer-planlimet.png",
         "thumb": "assets/thumb-rektangulaer-planlimet.png",
-        "closeupDay": "assets/closeup-day-rektangulaer.webp",
-        "closeupNight": "assets/closeup-night-rektangulaer.webp"
+        "closeupDay": "assets/closeup-day-rektangulaer-planlimet.webp",
+        "closeupNight": "assets/closeup-night-rektangulaer-planlimet.webp"
       }
     },
     {
@@ -295,8 +295,8 @@
         "shadowDay": "assets/shadow-day-rund-planlimet.png",
         "shadowNight": "assets/shadow-night-rund-planlimet.png",
         "thumb": "assets/thumb-rund-planlimet.png",
-        "closeupDay": "assets/closeup-day-rund.webp",
-        "closeupNight": "assets/closeup-night-rund.webp"
+        "closeupDay": "assets/closeup-day-rund-planlimet.webp",
+        "closeupNight": "assets/closeup-night-rund-planlimet.webp"
       }
     },
     {
@@ -334,8 +334,8 @@
         "shadowDay": "assets/shadow-day-rektangulaer-nedfaeldet.png",
         "shadowNight": "assets/shadow-night-rektangulaer-nedfaeldet.png",
         "thumb": "assets/thumb-rektangulaer-nedfaeldet.png",
-        "closeupDay": "assets/closeup-day-rektangulaer.webp",
-        "closeupNight": "assets/closeup-night-rektangulaer.webp"
+        "closeupDay": "assets/closeup-day-rektangulaer-nedfaeldet.webp",
+        "closeupNight": "assets/closeup-night-rektangulaer-nedfaeldet.webp"
       }
     },
     {
@@ -373,8 +373,8 @@
         "shadowDay": "assets/shadow-day-rund-nedfaeldet.png",
         "shadowNight": "assets/shadow-night-rund-nedfaeldet.png",
         "thumb": "assets/thumb-rund-nedfaeldet.png",
-        "closeupDay": "assets/closeup-day-rund.webp",
-        "closeupNight": "assets/closeup-night-rund.webp"
+        "closeupDay": "assets/closeup-day-rund-nedfaeldet.webp",
+        "closeupNight": "assets/closeup-night-rund-nedfaeldet.webp"
       }
     },
     {
@@ -412,8 +412,8 @@
         "shadowDay": "assets/shadow-day-afsaetning-hojre-planlimet.png",
         "shadowNight": "assets/shadow-night-afsaetning-hojre-planlimet.png",
         "thumb": "assets/thumb-afsaetning-hojre-planlimet.png",
-        "closeupDay": "assets/closeup-day-afsaetning-hojre.webp",
-        "closeupNight": "assets/closeup-night-afsaetning-hojre.webp"
+        "closeupDay": "assets/closeup-day-afsaetning-hojre-planlimet.webp",
+        "closeupNight": "assets/closeup-night-afsaetning-hojre-planlimet.webp"
       }
     },
     {
@@ -451,8 +451,8 @@
         "shadowDay": "assets/shadow-day-afsaetning-hojre-nedfaeldet.png",
         "shadowNight": "assets/shadow-night-afsaetning-hojre-nedfaeldet.png",
         "thumb": "assets/thumb-afsaetning-hojre-nedfaeldet.png",
-        "closeupDay": "assets/closeup-day-afsaetning-hojre.webp",
-        "closeupNight": "assets/closeup-night-afsaetning-hojre.webp"
+        "closeupDay": "assets/closeup-day-afsaetning-hojre-nedfaeldet.webp",
+        "closeupNight": "assets/closeup-night-afsaetning-hojre-nedfaeldet.webp"
       }
     },
     {
@@ -490,8 +490,8 @@
         "shadowDay": "assets/shadow-day-afsaetning-venstre-planlimet.png",
         "shadowNight": "assets/shadow-night-afsaetning-venstre-planlimet.png",
         "thumb": "assets/thumb-afsaetning-venstre-planlimet.png",
-        "closeupDay": "assets/closeup-day-afsaetning-venstre.webp",
-        "closeupNight": "assets/closeup-night-afsaetning-venstre.webp"
+        "closeupDay": "assets/closeup-day-afsaetning-venstre-planlimet.webp",
+        "closeupNight": "assets/closeup-night-afsaetning-venstre-planlimet.webp"
       }
     },
     {
@@ -529,8 +529,8 @@
         "shadowDay": "assets/shadow-day-afsaetning-venstre-nedfaeldet.png",
         "shadowNight": "assets/shadow-night-afsaetning-venstre-nedfaeldet.png",
         "thumb": "assets/thumb-afsaetning-venstre-nedfaeldet.png",
-        "closeupDay": "assets/closeup-day-afsaetning-venstre.webp",
-        "closeupNight": "assets/closeup-night-afsaetning-venstre.webp"
+        "closeupDay": "assets/closeup-day-afsaetning-venstre-nedfaeldet.webp",
+        "closeupNight": "assets/closeup-night-afsaetning-venstre-nedfaeldet.webp"
       }
     },
     {
