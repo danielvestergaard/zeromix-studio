@@ -15,7 +15,7 @@
     <div id="loading-veil" class="loading-veil" aria-live="polite">
       <div class="loading-veil__inner">
         <img class="loading-veil__logo" src="assets/zeromix-logo-white.png" alt="zeromix" />
-        <span class="loading-veil__sub">København · Massiv messing</span>
+        <span class="loading-veil__sub">Massiv messing</span>
         <div class="loading-veil__bar"><div id="loading-progress" class="loading-veil__fill"></div></div>
       </div>
     </div>
@@ -25,7 +25,6 @@
       <canvas id="cad-canvas" class="cad-canvas" hidden></canvas>
       <div class="stage-scrim stage-scrim--top" aria-hidden="true"></div>
       <div id="left-scrim" class="stage-scrim stage-scrim--left" aria-hidden="true"></div>
-      <div class="stage-scrim stage-scrim--bottom-right" aria-hidden="true"></div>
 
       <!-- Top Header Chrome -->
       <header class="top-bar">
@@ -58,21 +57,14 @@
               <circle cx="15.5" cy="15.5" r="1.2" fill="currentColor" stroke="none" />
             </svg>
           </button>
-          <button id="btn-bag" class="icon-btn icon-btn--bag" type="button" title="Kurv" aria-label="Åbn kurv">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65">
-              <path d="M5.5 8.5h13l-1 11.5h-11l-1-11.5Z" stroke-linejoin="round" />
-              <path d="M9 8.5V6.8a3 3 0 0 1 6 0v1.7" />
-            </svg>
-            <span id="bag-count" class="bag-count" hidden>0</span>
-          </button>
         </nav>
       </header>
 
       <!-- Left Negative-Space Zone Selector -->
       <aside id="zone-rail" class="zone-rail" aria-label="Vælg produkter"></aside>
 
-      <!-- Bottom-Right Bare/Clear + Subtle Shortcut Bar -->
-      <div id="bottom-controls" class="bottom-controls">
+      <!-- Bottom-Right Utility Controls (hidden for clean presentation; keyboard shortcuts W / Space / G remain active) -->
+      <div id="bottom-controls" class="bottom-controls" hidden>
         <button id="btn-cad" class="text-btn" type="button" title="Skift 3D CAD wireframe / 3D model (W)">
           3D CAD <span class="kbd">W</span>
         </button>
@@ -110,8 +102,7 @@
           </div>
 
           <div class="detail-panel__actions">
-            <button id="detail-purchase" class="cta-primary" type="button">LÆG I KURV</button>
-            <a id="detail-shop-link" class="text-btn" target="_blank" rel="noopener noreferrer">
+            <a id="detail-shop-link" class="cta-primary" target="_blank" rel="noopener noreferrer">
               SE PÅ ZEROMIX.DK ↗
             </a>
           </div>
@@ -126,25 +117,6 @@
           </div>
         </div>
       </section>
-
-      <!-- Bag Drawer -->
-      <aside id="bag-drawer" class="drawer" hidden aria-label="Kurv">
-        <div class="drawer__header">
-          <span class="drawer__title">DIN OPSTILLING</span>
-          <button id="bag-close" class="icon-btn icon-btn--sm" type="button" aria-label="Luk">✕</button>
-        </div>
-        <div id="bag-items" class="drawer__body"></div>
-        <div class="drawer__footer">
-          <div class="bag-total">
-            <span>SAMLET PRIS</span>
-            <span id="bag-total-price">0 kr</span>
-          </div>
-          <button id="bag-add-active" class="text-btn" type="button">TILFØJ AKTIV KOMBINATION</button>
-          <a href="https://zeromix.dk/collections/vaske" target="_blank" rel="noopener noreferrer" class="cta-primary">
-            GÅ TIL ZEROMIX.DK
-          </a>
-        </div>
-      </aside>
 
       <!-- Collapsible G-key Studio Tuning Panel -->
       <aside id="studio-panel" class="studio-panel" hidden aria-label="Studio Tuning">

@@ -10,10 +10,6 @@ import {
 } from './studio';
 import type { CatalogItem, Manifest, Mood, MountingId, StudioParams } from './types';
 
-function formatDkk(amount: number): string {
-  return `${amount.toLocaleString('da-DK')} kr`;
-}
-
 async function boot(): Promise<void> {
   const res = await fetch(`assets/manifest.json?v=${Date.now()}`);
   if (!res.ok) throw new Error(`Failed to load assets/manifest.json (${res.status})`);
@@ -112,8 +108,6 @@ async function boot(): Promise<void> {
   let showStackInDetail = urlParams.get('stack') === '1';
   let opticsActive = false;
   let studioOpen = false;
-  let bagOpen = false;
-  const bagItems = new Map<string, number>();
 
   // DOM refs
   const loadingVeil = document.getElementById('loading-veil')!;
@@ -130,8 +124,6 @@ async function boot(): Promise<void> {
   const btnClear = document.getElementById('btn-clear')!;
   const btnCad = document.getElementById('btn-cad')!;
   const btnOptics = document.getElementById('btn-optics')!;
-  const btnBag = document.getElementById('btn-bag')!;
-  const bagCount = document.getElementById('bag-count')!;
   const wordmarkBtn = document.getElementById('wordmark-btn')!;
 
   const detailPanel = document.getElementById('detail-panel')!;
@@ -142,18 +134,11 @@ async function boot(): Promise<void> {
   const detailDimensions = document.getElementById('detail-dimensions')!;
   const detailMounting = document.getElementById('detail-mounting')!;
   const detailAltThumb = document.getElementById('detail-alt-thumb') as HTMLImageElement;
-  const detailPurchase = document.getElementById('detail-purchase')!;
   const detailShopLink = document.getElementById('detail-shop-link') as HTMLAnchorElement;
   const detailToggleStack = document.getElementById('detail-toggle-stack')!;
   const detailReturn = document.getElementById('detail-return')!;
   const detailPrev = document.getElementById('detail-prev')!;
   const detailNext = document.getElementById('detail-next')!;
-
-  const bagDrawer = document.getElementById('bag-drawer')!;
-  const bagItemsEl = document.getElementById('bag-items')!;
-  const bagTotalPrice = document.getElementById('bag-total-price')!;
-  const bagClose = document.getElementById('bag-close')!;
-  const bagAddActive = document.getElementById('bag-add-active')!;
 
   const studioPanel = document.getElementById('studio-panel')!;
   const studioMoodTag = document.getElementById('studio-mood-tag')!;
@@ -516,53 +501,10 @@ async function boot(): Promise<void> {
     openDetail(cyclePool[nextIdx].id);
   }
 
-  function syncBagUi(): void {
-    let totalCount = 0;
-    let totalDkk = 0;
-    bagItemsEl.innerHTML = '';
-
-    for (const [id, qty] of bagItems) {
-      const item = manifest.items.find((i) => i.id === id);
-      if (!item) continue;
-      totalCount += qty;
-      totalDkk += item.priceDkk * qty;
-      const row = document.createElement('div');
-      row.className = 'bag-item';
-      row.innerHTML = `
-        <img src="${item.assets.thumb}" alt="${item.shortName}" />
-        <div>
-          <div class="bag-item__title">${item.title}</div>
-          <div class="bag-item__sub">${qty} × ${item.priceFormatted}</div>
-        </div>
-        <button class="icon-btn icon-btn--sm" type="button" aria-label="Fjern">✕</button>
-      `;
-      row.querySelector('button')!.addEventListener('click', () => {
-        bagItems.delete(id);
-        syncBagUi();
-      });
-      bagItemsEl.appendChild(row);
-    }
-
-    if (totalCount === 0) {
-      bagItemsEl.innerHTML = `<p class="bag-empty">Din kurv er tom. Vælg montering, messingvask og vandhane, eller tilføj din aktive kombination nedenfor.</p>`;
-    }
-    bagTotalPrice.textContent = formatDkk(totalDkk);
-    bagCount.textContent = String(totalCount);
-    bagCount.hidden = totalCount === 0;
-  }
-
-  function setBagOpen(open: boolean): void {
-    bagOpen = open;
-    bagDrawer.hidden = !open;
-    if (open) setStudioOpen(false);
-    syncBagUi();
-  }
-
   function setStudioOpen(open: boolean): void {
     studioOpen = open;
     studioPanel.hidden = !open;
     if (open) {
-      setBagOpen(false);
       renderStudioControls(studioControlsEl, params, mood, () => renderer.updateParams(params));
     }
   }
@@ -628,18 +570,7 @@ async function boot(): Promise<void> {
   };
   btnCad.addEventListener('click', () => cycleCadMode());
   btnOptics.addEventListener('click', () => setOptics(!opticsActive));
-  btnBag.addEventListener('click', () => setBagOpen(!bagOpen));
-  bagClose.addEventListener('click', () => setBagOpen(false));
-  bagAddActive.addEventListener('click', () => {
-    for (const id of activeIds) bagItems.set(id, (bagItems.get(id) ?? 0) + 1);
-    syncBagUi();
-  });
 
-  detailPurchase.addEventListener('click', () => {
-    if (!detailId) return;
-    bagItems.set(detailId, (bagItems.get(detailId) ?? 0) + 1);
-    setBagOpen(true);
-  });
   detailToggleStack.addEventListener('click', () => {
     if (!detailId) return;
     showStackInDetail = !showStackInDetail;
@@ -713,7 +644,6 @@ async function boot(): Promise<void> {
       setStudioOpen(!studioOpen);
     } else if (ev.key === 'Escape') {
       if (studioOpen) setStudioOpen(false);
-      else if (bagOpen) setBagOpen(false);
       else if (detailId) closeDetail();
     } else if (ev.key === 'ArrowLeft' && detailId) {
       cycleDetail(-1);
@@ -766,10 +696,6 @@ async function boot(): Promise<void> {
   }
   if (urlParams.get('studio') === '1') {
     setStudioOpen(true);
-  }
-  if (urlParams.get('bag') === '1') {
-    for (const id of activeIds) bagItems.set(id, 1);
-    setBagOpen(true);
   }
 
   loadingVeil.classList.add('is-hidden');
